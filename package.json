@@ -1,0 +1,13 @@
+{
+  "name": "uw-level-filter",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "node-fetch": "^3.0.0",
+    "tradingview-mcp": "file:../../tradingview-mcp"
+  }
+}
